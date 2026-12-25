@@ -1,16 +1,17 @@
-# Wo nutzt CHECK24 Profis KI bei der Elektrikersuche?
+# Bestandsaufnahme KI – Wo wird KI bei der Elektrikersuche eingesetzt?
 
-**Zwei Anwendungen sind belegt.** Die KI-Assistentin Sophie begleitet Kunden von der Suche bis zum Profil. Auf ausgewählten Profilen fasst KI zusätzlich die Erfahrungsberichte anderer Kunden zusammen.
+## 1. Sophie AI begleitet die Suche bis zur Kontaktaufnahme
 
-| Station | Was Kunden sehen | Nutzen |
-| --- | --- | --- |
-| [Landingpage](https://handwerk.check24.de/craftsmen/elektriker) | Unter den Kundenstimmen bietet **Sophie** ein Freitextfeld und Einstiegsfragen zur Wahl des Elektrikers an. | Kunden können ihr Anliegen in eigenen Worten schildern, auch wenn ihnen Fachbegriffe fehlen. |
-| Ergebnisliste | Zwischen den Treffern schlägt **Sophie** Fragen vor, etwa ob die angezeigten Preise verbindlich sind. | Kunden können direkt beim Vergleich klären, wie verlässlich ein Preis ist. |
-| Profil | **Sophie** bietet Hilfe zum Ablauf der Kontaktaufnahme und bei Problemen mit einem Betrieb an. | Kunden können vor der Anfrage klären, was danach passiert. |
-| Profil · Bewertungen | Eine ausdrücklich als **KI-generiert** gekennzeichnete Zusammenfassung bündelt Lob und Kritik. | Kunden erkennen wiederkehrende Stärken und einzelne Kritikpunkte, ohne alle Rezensionen zu lesen. |
+Sophie ist auf der [Elektriker-Landingpage](https://handwerk.check24.de/craftsmen/elektriker), in der Ergebnisliste und im Profil erreichbar. Wer die Suche im Chat startet, kann sein Vorhaben in eigenen Worten schildern. [Sophie](https://handwerk.check24.de/craftsmen/handwerker/vergleichen) stellt Rückfragen, schlägt passende Elektriker vor und kann sie direkt kontaktieren.
 
-**Stichprobe im Profil.** Bei GLS-Elektrotechnik verdichtete die KI 98 Bewertungen. Sie hob die saubere Arbeit hervor und erwähnte fehlendes Kleinmaterial als Einzelfall. Der Hinweis auf fehlende Abdichtungsmasse ließ sich in einer Rezension wiederfinden. Bei EvB mit acht Bewertungen erschien keine Zusammenfassung.
+**Was passiert, wenn ich schon Angebote vor mir habe?** Im Wallbox-Test erkannte Sophie zwar, dass es um eine Wallbox ging. Sie konnte aber weder die aktuelle Trefferliste noch das geöffnete Angebot einsehen. Für den Vergleich bat sie um einen Screenshot der eigenen Plattform.
 
-**Grenze des Befunds.** CHECK24 bezeichnet [Sophie im Handwerkervergleich](https://handwerk.check24.de/craftsmen/handwerker/vergleichen) als KI-Assistentin. Im Elektrikertest waren die Chatangebote sichtbar, eine Antwort ließ sich nicht prüfen. Für die automatische Preisberechnung, die Sortierung nach Beliebtheit und den Profi-Score war kein KI-Einsatz belegt.
+Das war gerade dort ein Problem, wo derselbe Elektriker mehrfach mit unterschiedlichen Preisen auftauchte. Sophie konnte weder erklären, worin sich diese Varianten unterschieden, noch einschätzen, welche zum eigenen Stellplatz passte.
 
-*Browser-Test am 25.12.2026 · München 80331 · Herd und Backofen sowie Wallbox/E-Ladesäule · ohne Anmeldung oder Kontaktaufnahme*
+## 2. KI fasst Kundenbewertungen im Profil zusammen
+
+Auf ausgewählten Profilen bündelt die KI wiederkehrendes Lob und einzelne Kritikpunkte. Bei GLS-Elektrotechnik ließen sich so die Erfahrungen aus 98 Bewertungen überblicken, ohne jede Rezension zu lesen.
+
+**Wie aussagekräftig ist das für meinen Auftrag?** Die Zusammenfassung bezieht sich auf den Betrieb insgesamt. So flossen bei GLS Erfahrungen mit Leuchten, Herden und Kochfeldern in denselben Text ein. Wer eine Wallbox installieren lassen möchte, erfährt daraus wenig darüber, wie oft und wie gut der Betrieb genau diese Arbeit erledigt hat.
+
+[Weiter zu den Verbesserungsideen am Beispiel Wallbox](CASE.md)
