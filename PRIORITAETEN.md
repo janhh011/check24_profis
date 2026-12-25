@@ -11,7 +11,7 @@
 | **3** | **Foto als Eingabe** | Zweiter Eingabeweg zu 2 | Zeigt, was er nicht benennen kann |
 | **4** | **MCP und WebMCP** | Ausblick | Der eigene Assistent vergleicht und fragt an |
 
-**Gestaltungsprinzip für alles:** KI steckt im Ablauf, nicht nur im Chatfenster.
+**Gestaltungsprinzip für alles:** Heute antwortet Sophie. Künftig arbeitet die Seite mit.
 
 **Reihenfolge:** Der Vergleich ist am wichtigsten. Im Ablauf kommt die Beschreibung zuerst, weil der Vergleich die Anforderungen braucht.
 
@@ -20,6 +20,20 @@
 > „Ich hätte gern eine Steckdose und Licht hinten im Garten.“
 
 Dafür ist ein Elektriker zuständig. Als Laie findet man es aber schwer: Steckdose und Licht gehören zu „Lampen, Lichtschalter und Steckdosen“, die Leitung zu „Strom und Verkabelung“. „Leitung im Außenbereich“ taucht erst in den Projektfragen auf.
+
+## Der Hauptablauf: Das Gespräch steuert die Seite
+
+Kein fünfter Punkt, sondern die Verbindung von 2 und 1.
+
+1. **Beschreiben:** Der Kunde schildert sein Anliegen, im Suchfeld oder bei Sophie.
+2. **Mitlesen:** Eine Projektkarte füllt sich sichtbar mit Leistung, Ort und offenen Punkten.
+3. **Rückfragen:** Höchstens drei, dann reicht es.
+4. **Bestätigen:** Der Kunde prüft die Karte und klickt auf „Passende Elektriker ansehen“. Er wird nicht automatisch weitergeleitet.
+5. **Vergleichen:** Die Liste ist gefiltert, das passendste Angebot hervorgehoben und begründet. Eine Alternative steht direkt daneben.
+
+> **Passt am besten:** Erdarbeiten sind enthalten. **Alternative:** günstiger, aber ohne Erdarbeiten.
+
+**Regel:** Feste Kriterien wie Umfang, Verfügbarkeit und Preis bestimmen die Auswahl. Die KI erklärt sie nur.
 
 ## 1. Angebote verstehen und vergleichen
 
@@ -72,14 +86,18 @@ Dafür ist ein Elektriker zuständig. Als Laie findet man es aber schwer: Steckd
 
 **Präsentation:** Bestandsaufnahme, Problem, Lösung mit Live-Demo, Vorteile und Test, Ausblick.
 
+**Präsentationsform:** PowerPoint zum Vortragen, PDF zum Verschicken. Lösungsfolien verlinken direkt auf die passende Stelle im Prototyp.
+
 **Prototyp mit Claude API auf Vercel:**
 
-| Teil | Umfang |
-|---|---|
-| Angebote vergleichen, Fragen im Profil | Bauen |
-| Anliegen beschreiben | Bauen |
-| Foto | Ergänzen, sobald beides stabil läuft |
-| MCP und WebMCP | Nur auf der Folie |
+| Stufe | Teil | Grund |
+|---|---|---|
+| **Muss** | Beschreiben, Projektkarte, hervorgehobenes Angebot mit Begründung | Zeigt die Hauptidee vollständig |
+| **Soll** | Fragen im Profil, zunächst mit drei vorgegebenen Fragen | Vertieft den Vergleich, trägt die Demo aber nicht |
+| **Kann** | Foto | Eindrucksvoll, aber zusätzliche Fehlerquelle |
+| **Nicht bauen** | MCP, WebMCP, freier Chat zu beliebigen Themen, Login | Folie genügt oder lenkt ab |
+
+**Vereinfachung:** Statt eines offenen Chats ein Eingabefeld und bis zu drei Rückfragen mit Antwortknöpfen. Das wirkt genauso, ist live aber viel verlässlicher.
 
 - Claude versteht und erklärt. Normaler Code filtert und rechnet, damit keine Preise erfunden werden.
 - API-Schlüssel nur auf dem Server, mit Ausgabenlimit und Zugriffsschutz.
