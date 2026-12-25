@@ -1,17 +1,41 @@
-# Bestandsaufnahme KI – Wo wird KI bei der Elektrikersuche eingesetzt?
+# Bestandsaufnahme: Wo setzt CHECK24 Profis bei Elektrikern KI ein?
 
-## 1. Sophie AI begleitet die Suche bis zur Kontaktaufnahme
+Stand 25.12.2026 · Kundensicht, nicht eingeloggt, Desktop, PLZ 10707 Berlin · [Elektriker-Seite](https://handwerk.check24.de/craftsmen/elektriker)
 
-Sophie ist auf der [Elektriker-Landingpage](https://handwerk.check24.de/craftsmen/elektriker), in der Ergebnisliste und im Profil erreichbar. Wer die Suche im Chat startet, kann sein Vorhaben in eigenen Worten schildern. [Sophie](https://handwerk.check24.de/craftsmen/handwerker/vergleichen) stellt Rückfragen, schlägt passende Elektriker vor und kann sie direkt kontaktieren.
+**Kurz gesagt:** KI ist an zwei Stellen erkennbar, bei der Assistentin Sophie und bei der Zusammenfassung von Bewertungen. Sophie hilft gut beim Einstieg. Sobald Angebote auf dem Bildschirm stehen, kennt sie diese aber nicht.
 
-**Was passiert, wenn ich schon Angebote vor mir habe?** Im Wallbox-Test erkannte Sophie zwar, dass es um eine Wallbox ging. Sie konnte aber weder die aktuelle Trefferliste noch das geöffnete Angebot einsehen. Für den Vergleich bat sie um einen Screenshot der eigenen Plattform.
+| Station | KI heute | Nutzen | Grenze im Test |
+|---|---|---|---|
+| **Landingpage** | Sophie | Problem in eigenen Worten schildern, passende Leistung und Angebote im Chat erhalten | Eigener Weg neben der normalen Suche |
+| **Projektfragen** | Sophie nur über das Chat-Symbol | Hilfe bei Unsicherheit | Fragen selbst sind feste Auswahlfelder |
+| **Ergebnisliste** | Sophie | Allgemeine Fragen klären | Liest die angezeigte Liste nicht |
+| **Profil** | Sophie, KI-Zusammenfassung der Bewertungen | Schneller Eindruck vom Betrieb | Sophie liest das Profil nicht, Kritik fehlt in der Zusammenfassung |
 
-Das war gerade dort ein Problem, wo derselbe Elektriker mehrfach mit unterschiedlichen Preisen auftauchte. Sophie konnte weder erklären, worin sich diese Varianten unterschieden, noch einschätzen, welche zum eigenen Stellplatz passte.
+## 1. Sophie: stark am Anfang, blind beim Vergleich
 
-## 2. KI fasst Kundenbewertungen im Profil zusammen
+**Was funktioniert:** Aus „Meine Sicherung fliegt ständig raus“ leitete Sophie die richtige Leistung ab. Auf Nachfrage zeigte sie passende Elektriker mit Preisen im Chat.
 
-Auf ausgewählten Profilen bündelt die KI wiederkehrendes Lob und einzelne Kritikpunkte. Bei GLS-Elektrotechnik ließen sich so die Erfahrungen aus 98 Bewertungen überblicken, ohne jede Rezension zu lesen.
+**Was fehlt:** In der Ergebnisliste konnte sie die ersten drei Anbieter nicht vergleichen, im Profil den Elektriker nicht erkennen. Mit Namen verglich sie zwei von drei Betrieben. Der dritte fehlte ihr, obwohl er in der Liste stand.
 
-**Wie aussagekräftig ist das für meinen Auftrag?** Die Zusammenfassung bezieht sich auf den Betrieb insgesamt. So flossen bei GLS Erfahrungen mit Leuchten, Herden und Kochfeldern in denselben Text ein. Wer eine Wallbox installieren lassen möchte, erfährt daraus wenig darüber, wie oft und wie gut der Betrieb genau diese Arbeit erledigt hat.
+**Wo das am meisten stört:** Die Wallbox-Suche zeigte 89 Ergebnisse, darunter aber nur **drei bei CHECK24 registrierte Betriebe**. Einer davon erschien mit mindestens 32 Varianten. Auf die Frage nach den Preisunterschieden antwortete Sophie, sie könne diese nicht erkennen.
 
-[Weiter zu den Verbesserungsideen am Beispiel Wallbox](CASE.md)
+## 2. Bewertungen: schnell gelesen, aber zu glatt
+
+Vier von sieben geprüften Profilen haben eine als „KI-generiert“ gekennzeichnete Zusammenfassung (27 bis 93 Bewertungen). Ein Profil mit 8 Bewertungen hatte keine.
+
+- **Kritik fehlt:** Alle vier Texte nennen nur Lob. Bei CT Elektro Service (80 % Weiterempfehlung) berichten einzelne Kunden von Mehrkosten, einem geplatzten Termin und einer durchbohrten Wand.
+- **Kein Bezug zum Auftrag:** Der Text beschreibt den Betrieb insgesamt. Wer eine Wallbox sucht, erfährt nicht, wie gut der Betrieb genau diese Arbeit macht.
+
+## 3. Automatisiert, aber nicht als KI gekennzeichnet
+
+- **Projektfragen:** Je nach Leistung unterschiedlich. Bei Wallbox und Herd geht es direkt zur Ergebnisliste.
+- **Preise:** „Automatisch berechnet“ aus Projektangaben und Preisen der Elektriker.
+- **Sortierung nach Beliebtheit, Vorauswahl der Top 3, Profi-Score:** Ob KI dahintersteckt, ist von außen nicht erkennbar.
+
+## Offen
+
+- **Kontaktaufnahme durch Sophie:** Im ausgeloggten Test sagte sie, sie könne Elektriker nicht selbst kontaktieren. Ein früherer Test kam zu einem anderen Ergebnis.
+- **Foto-Upload:** Laut Sophie möglich, wenn die Funktion angezeigt wird. Im Test war keine sichtbar.
+- **Nicht geprüft:** eingeloggter Bereich, App, alles nach dem Klick auf „Kontaktieren“. Sophies Antworten können variieren.
+
+Verbesserungsideen: [CASE.md](CASE.md) · [CASE_Claude.md](CASE_Claude.md)
