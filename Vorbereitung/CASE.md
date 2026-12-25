@@ -32,4 +32,4 @@ Zwei Gruppen erhalten dieselben nach Betrieb sortierten Varianten. Eine Gruppe b
 
 **Die Kontaktaufnahme bleibt eine eigene Entscheidung.** Im Praxistest wurde versehentlich ein Elektriker kontaktiert. Eine direkte Rücknahme war nicht auffindbar. Deshalb sollte Sophie Empfänger und Nachricht vorab zeigen, erst nach ausdrücklicher Bestätigung senden und anschließend eine Rücknahme anbieten.
 
-[Zur Bestandsaufnahme](README.md)
+[Zur Bestandsaufnahme](BESTANDSAUFNAHME.md)

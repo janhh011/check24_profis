@@ -1,101 +1,87 @@
-# Prioritäten: Was aus den drei Cases folgt
+# Prioritäten: KI bei CHECK24 Profis, Service „Elektriker“
 
-Grundlage: [CASE.md](CASE.md) (ChatGPT) · [CASE_Claude.md](CASE_Claude.md) (Claude) · [PERSONAL_NOTES.md](PERSONAL_NOTES.md) (Jan)
+> **Der Kunde beschreibt oder zeigt sein Anliegen einmal. Die KI erklärt ihm, welches Angebot dazu passt.** Auf CHECK24 und später auch in seinem eigenen Assistenten.
 
-## Die Kernidee
+## Auf einen Blick
 
-> **Einmal beschreiben, überall passend beraten.**
-
-In der Aufgabenstellung verspricht CHECK24: „Unsere Kunden beschreiben einmalig ihr Projekt.“ Genau das klappt für Laien noch nicht. Die KI macht aus einer freien Beschreibung einen **Projektbrief**, den Suche, Angebote und Profil gemeinsam nutzen.
-
-## Vergleich der drei Cases
-
-| Idee | ChatGPT | Claude | Jan |
-|---|:---:|:---:|:---:|
-| Anliegen in Alltagssprache beschreiben | ✓ | teilweise | **✓ Schwerpunkt** |
-| Angebote verständlich vergleichen | **✓ Schwerpunkt** | **✓ Schwerpunkt** | ✓ |
-| Bewertungen passend zum Auftrag | ✓ | ✓ | nein |
-| Foto als Eingabe | später | ✓ | ✓ |
-| KI im Ablauf statt nur im Chatfenster | teilweise | teilweise | **✓** |
-| MCP und WebMCP | nein | nein | **✓** |
-
-## Prioritäten
-
-| | Was | Warum an dieser Stelle |
-|---|---|---|
-| **1** | **Anliegen frei beschreiben** (Landingpage und Projektfragen) | Betrifft jeden Kunden und liefert die Angaben für alles Weitere |
-| **2** | **Angebote passend erklären** (Ergebnisliste) | Alle drei Cases nennen es, und Sophie kann es heute nachweislich nicht |
-| **3** | **Bewertungen zum Auftrag** (Profil) | Hilft bei der letzten Entscheidung, braucht aber genug passende Bewertungen |
-| **Ausblick** | **Eigener Assistent über MCP und WebMCP** | Strategisch spannend, aber jenseits des gefragten Wegs und technisch früh |
-
-### 1. Anliegen frei beschreiben
-
-**Heute:** „Elektrik im Garten“ passt in keine Leistung. Bei der Wallbox kommen gar keine Fragen, dafür 89 Ergebnisse mit nur drei registrierten Betrieben.
-
-**Künftig:** Der Kunde schreibt einen Satz. Die KI erkennt die Leistung, stellt höchstens drei einfache Fragen und zeigt den Projektbrief zur Bestätigung. „Weiß ich nicht“ ist immer erlaubt und wird zum Prüfpunkt für den Elektriker.
-
-**Vorteil:** Kunden finden den richtigen Weg, Elektriker erhalten klarere Anfragen, CHECK24 verliert weniger Kunden am Einstieg.
-
-### 2. Angebote passend erklären
-
-**Heute:** Sophie kann die angezeigte Liste nicht lesen und Preisunterschiede nicht erklären.
-
-**Künftig:** Eine Variante je Betrieb, passend zum Projektbrief. Direkt am Angebot steht, was passt, was fehlt und was zu klären ist. Dafür muss niemand einen Chat öffnen.
-
-**Vorteil:** Kunden vergleichen gleichen Umfang statt nur Preise.
-
-### 3. Bewertungen zum Auftrag
-
-**Heute:** Die KI-Zusammenfassung beschreibt den ganzen Betrieb und nannte in vier geprüften Profilen keine Kritik.
-
-**Künftig:** Lob und Kritik zur gesuchten Leistung, mit Anzahl und Link zu den Originalen.
-
-**Vorteil:** Ehrlicheres Bild, mehr Vertrauen.
-
-## Warum nicht mit dem Vergleich beginnen?
-
-ChatGPT und Claude wollten dort starten. Ein guter Vergleich braucht aber zuerst die Anforderungen. Kennt CHECK24 drei Antworten zur Wallbox, fallen viele der mindestens 32 Varianten eines Betriebs von selbst weg.
-
-**Wahrscheinliche Rückfrage im Interview:** „Das kann Sophie doch schon.“
-**Antwort:** Ja, im Chat. Im normalen Ablauf fehlt es, und in der Liste hilft sie nicht weiter. Neu ist nicht der Chatbot, sondern dass der Kontext mitläuft.
-
-## Was keine eigene Priorität ist
-
-- **Foto:** Erweiterung von Priorität 1. Vorher eingeloggt prüfen, ob es den Upload schon gibt.
-- **Sophie prominenter machen:** Kein Ziel für sich. Die Hilfe erscheint dort, wo die Frage entsteht.
-- **Varianten bündeln:** Sinnvoll, braucht aber keine KI.
-
----
-
-## Umsetzung als Live-Prototyp
-
-**Umfang:** Eine durchgehende Geschichte, „Strom im Garten“, auf drei Bildschirmen.
-
-| Bildschirm | Was man sieht | KI | Normaler Code |
+| | Was | Rolle | Vorteil für den Kunden |
 |---|---|---|---|
-| **1. Beschreiben** | Freitextfeld, drei Rückfragen, Projektbrief | Versteht Text, wählt Fragen | Prüft Pflichtangaben |
-| **2. Vergleichen** | Drei bis fünf Angebote mit „Passt, weil“ und „Noch klären“ | Formuliert die Erklärung | Filtert und berechnet Preise |
-| **3. Profil** | Bewertungen zum Auftrag mit Originalen | Ordnet Bewertungen zu, fasst zusammen | Zählt und verlinkt |
+| **1** | **Angebote verstehen und vergleichen**, in Liste und Profil | Hauptidee | Weiß, welches Angebot passt und warum |
+| **2** | **Anliegen in Alltagssprache beschreiben**, auch in der normalen Suche | Voraussetzung | Findet das Richtige ohne Fachbegriffe |
+| **3** | **Foto als Eingabe** | Zweiter Eingabeweg zu 2 | Zeigt, was er nicht benennen kann |
+| **4** | **MCP und WebMCP** | Ausblick | Der eigene Assistent vergleicht und fragt an |
 
-**Wichtigste Regel:** Die KI erfindet weder Preise noch Leistungen. Sie erklärt nur, was in den Daten steht.
+**Gestaltungsprinzip für alles:** KI steckt im Ablauf, nicht nur im Chatfenster.
 
-**Technik:** Next.js auf Vercel. Die Claude API wird nur auf dem Server aufgerufen und liefert den Projektbrief in einem festen Datenformat.
+**Reihenfolge:** Der Vergleich ist am wichtigsten. Im Ablauf kommt die Beschreibung zuerst, weil der Vergleich die Anforderungen braucht.
 
-**Für eine sichere Live-Demo:**
-- API-Schlüssel nur als Umgebungsvariable in Vercel, nie im Browser oder auf GitHub
-- Ausgabenlimit und Zugriffsschutz, damit niemand fremdes Guthaben verbraucht
-- Gespeicherte Beispielantwort, falls Internet oder API ausfallen
-- Erfundene Betriebe und Bewertungen, Hinweis „Konzept-Prototyp“, kein CHECK24-Logo
-- Kein echter Versand, der Kontakt endet bei einer Vorschau
+## Durchgehendes Beispiel
 
-**Nicht einbauen:** Login, Videochat, MCP. **Falls Zeit bleibt:** Foto-Upload.
+> „Ich hätte gern eine Steckdose und Licht hinten im Garten.“
 
-## Präsentation: fünf Folien
+Dafür ist ein Elektriker zuständig. Als Laie findet man es aber schwer: Steckdose und Licht gehören zu „Lampen, Lichtschalter und Steckdosen“, die Leitung zu „Strom und Verkabelung“. „Leitung im Außenbereich“ taucht erst in den Projektfragen auf.
 
-1. **Bestandsaufnahme:** Wo KI heute hilft und wo sie aufhört
-2. **Problem:** „Strom im Garten“ und 89 Wallbox-Ergebnisse
-3. **Lösung:** Der Projektbrief läuft durch alle drei Stationen, dann Live-Demo
-4. **Vorteile und Test:** Kunde, Elektriker, CHECK24
-5. **Ausblick:** Der eigene Assistent bringt den Projektbrief mit
+## 1. Angebote verstehen und vergleichen
 
-**So würde ich Erfolg messen:** Mehr Kunden kommen vom Einstieg bis zur Anfrage. Zusätzlich beobachten: Wie oft korrigieren Kunden den Projektbrief?
+**Heute:** Die Wallbox-Suche zeigte 89 Ergebnisse, aber nur drei registrierte Betriebe, einen davon mit mindestens 32 Varianten. Sophie konnte weder die Liste noch das geöffnete Profil lesen.
+
+**Künftig in der Liste:** Direkt am Angebot steht, was passt, was fehlt und was noch zu klären ist.
+
+> **Passt:** Leitung und Steckdose sind enthalten. **Noch klären:** Wer hebt den Graben aus?
+
+**Künftig im Profil:** Der Kunde stellt Fragen zum Betrieb und erhält Antworten mit Beleg.
+- „Hat er schon Wallboxen installiert?“
+- „Was sagen die Bewertungen, auch die kritischen?“
+- „Ist das das richtige Angebot für mich?“
+
+**Vorteil:** Kunden vergleichen gleichen Umfang statt nur Preise. Elektriker erhalten besser passende Anfragen. CHECK24 erfährt, was Kunden brauchen und woran sie zögern, und kann Anfragen mit Einwilligung gezielter vermitteln.
+
+## 2. Anliegen in Alltagssprache beschreiben
+
+**Heute:** Freie Beschreibung funktioniert nur im Chat mit Sophie. Suche und Projektfragen bestehen aus festen Kategorien.
+
+**Künftig:** Das Suchfeld versteht ganze Sätze. Die KI wählt die Leistung, stellt höchstens drei einfache Fragen und zeigt eine kurze Zusammenfassung zur Bestätigung. „Weiß ich nicht“ ist erlaubt und wird zum Prüfpunkt für den Elektriker.
+
+**Vorteil:** Weniger Abbrüche am Einstieg, klarere Anfragen, bessere Grundlage für den Vergleich.
+
+## 3. Foto als Eingabe
+
+**Künftig:** Der Kunde fotografiert zum Beispiel seinen Sicherungskasten. Die KI schlägt Angaben vor, der Kunde bestätigt sie. Eine Ferndiagnose gibt sie nicht.
+
+**Vorteil:** Weniger Rückfragen, auch ohne Fachwissen.
+
+**Noch prüfen:** Gibt es eingeloggt schon einen Foto-Upload?
+
+## 4. Ausblick: MCP und WebMCP
+
+**Warum:** Viele beginnen künftig bei ihrem eigenen Assistenten. Dort liegt der Kontext schon vor. CHECK24 hat Preise, geprüfte Profile und verifizierte Bewertungen an einem Ort und wäre damit eine gute Quelle für Vergleiche.
+
+**Wie:** Der Vergleich darf nach außen, die Kontaktaufnahme läuft weiter über CHECK24 und nur mit Bestätigung des Kunden.
+
+**Stand:** CHECK24 hat bereits eine App in ChatGPT. WebMCP wird in Chrome noch getestet.
+
+## Wahrscheinliche Rückfragen
+
+| Frage | Antwort |
+|---|---|
+| „Das kann Sophie doch schon.“ | Im Chat ja. In der normalen Suche fehlt es, und die sichtbaren Angebote kennt sie nicht. |
+| „Braucht das KI?“ | Varianten bündeln nicht. Freie Sprache verstehen und Unterschiede erklären schon. |
+| „Warum Daten an fremde Assistenten geben?“ | Sonst vergleichen sie anderswo. Die Anfrage bleibt bei CHECK24. |
+
+## Umsetzung
+
+**Präsentation:** Bestandsaufnahme, Problem, Lösung mit Live-Demo, Vorteile und Test, Ausblick.
+
+**Prototyp mit Claude API auf Vercel:**
+
+| Teil | Umfang |
+|---|---|
+| Angebote vergleichen, Fragen im Profil | Bauen |
+| Anliegen beschreiben | Bauen |
+| Foto | Ergänzen, sobald beides stabil läuft |
+| MCP und WebMCP | Nur auf der Folie |
+
+- Claude versteht und erklärt. Normaler Code filtert und rechnet, damit keine Preise erfunden werden.
+- API-Schlüssel nur auf dem Server, mit Ausgabenlimit und Zugriffsschutz.
+- Erfundene Betriebe, Hinweis „Konzept-Prototyp“, kein CHECK24-Logo, kein echter Versand.
+- Gespeicherte Beispielantwort, falls live etwas ausfällt.
