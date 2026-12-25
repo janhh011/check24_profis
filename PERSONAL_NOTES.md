@@ -1,68 +1,103 @@
-# Personal Notes: Meine Gedanken zum CHECK24 Profis Case
+# Personal Notes: Wo würde ich KI einsetzen?
 
-Jan, 25.12.2026 · Eigene Analyse aus Kundensicht, Beispiel „Elektrik im Garten“
+Jan · Beispiel aus dem Test: **„Ich möchte in meinem Garten Strom verlegen lassen.“**
 
-## Worum es mir geht
+> **Mein Leitgedanke:** KI nutzt den vorhandenen Kontext, um Komplexität zu verringern. Bis zur Kontaktaufnahme soll es so einfach wie möglich sein, auch für Laien.
 
-Warum nutze ich CHECK24 Profis? Ich möchte einen standardisierten Ablauf, Angebote schnell vergleichen und direkt den Preis sehen. Einen Handwerker zu rufen ist immer eine Hürde und lästig. Genau das soll die Plattform abnehmen, und ich muss mich auch als Laie wohlfühlen.
+## Auf einen Blick
 
-**Mein Leitgedanke:** KI soll den vorhandenen Kontext nutzen, um Komplexität zu verringern. Der Weg bis zur Kontaktaufnahme soll so einfach wie möglich sein.
+| | Wo | Was mich stört | Meine Idee |
+|---|---|---|---|
+| **1** | Landingpage | Keine Kategorie passt zu meinem Anliegen | Freie Suche, die mich richtig zuordnet |
+| **2** | Projektfragen | Zu fachlich, Angst vor dem falschen Klick | KI hilft direkt bei der Einordnung |
+| **3** | Angebote und Profil | Ich muss alles selbst durchlesen | KI liest die Angebote und sagt, was passt |
+| **4** | Sophie | Unscheinbar, Fähigkeiten unklar | Hinweise im passenden Moment |
+| **5** | Eigener Assistent | Mein Kontext liegt in ChatGPT, nicht bei CHECK24 | Anbindung über MCP und WebMCP |
+| **6** | Eingabe | Ich bin auf Sprache angewiesen | Fotos, später Video |
 
-## 1. Landingpage: Ich finde mein Anliegen nicht wieder
-
-**Problem:** Ich möchte im Garten Strom verlegen lassen. Als Laie weiß ich nicht, zu welcher Leistung das gehört, oder ob vielleicht der Gartenbauer zuständig ist.
-
-**Idee:** Ein prominentes Suchfeld, in dem ich mein Vorhaben frei beschreibe und das mich intern zum richtigen Ansprechpartner führt. Es braucht kein KI-Branding.
-
-<img src="screenshots/leistungen_1.png" width="260"> <img src="screenshots/leistungen_2.png" width="260">
-
-**Am Rand, eher außerhalb des Cases:** Auf der allgemeinen Profis-Seite liefert „Elektrik im Garten“ keinen Treffer. Ich werde nicht einmal zu den Elektrikern geführt.
-
-<img src="screenshots/suche_elektrik_im_garten.png" width="540">
-
-## 2. Projektfragen: Ich habe Angst, falsch zu klicken
-
-**Problem:** Die Optionen sind sehr spezifisch. Ob es sich um Starkstrom handelt, weiß ich nicht. Ich habe das Gefühl, im falschen Raster zu landen und dadurch Angebote nicht zu sehen. Gut ist, dass man nicht alles auswählen muss.
-
-**Idee:** Wenn die Fragen bleiben, sollte KI direkt dort bei der Einordnung helfen. Aus „Ich möchte Elektrik in meinem Garten“ kann sie besser ableiten, was ich brauche, als ich selbst.
-
-<img src="screenshots/projektfragen_kabel_leitungen.png" width="440">
-
-## 3. Angebote und Profile: KI muss sie für mich lesen können
-
-**Problem:** Ich habe Sophie gefragt, ob Elektro Velcani auch Arbeiten im Garten übernimmt. Sie konnte es nicht bestätigen und verwies mich auf das Profil. Ich muss also alle Angebote selbst durchsehen und verstehe nicht immer, was sie bedeuten.
-
-**Idee:** KI greift auf die konkreten Angebote zu und sagt mir, was für mich relevant ist. Das ist wie bei einem Paper: Ich will nicht alles lesen, sondern wissen, ob es für mich passt.
-
-<img src="screenshots/sophie_elektro_velcani.png" width="540">
-
-## 4. Sophie: zu unscheinbar
-
-**Problem:** Sophie sitzt unten rechts und wirkt wie ein normaler Chat-Assistent. Ich vermute, dass das wenig angenommen wird. Ich bin kein großer Fan davon, alles in Sophie zu packen, weil man schwer einschätzen kann, was sie kann.
-
-**Idee:** Mehr Anstoß im richtigen Moment, zum Beispiel ein Hinweis am Angebot: „Frag, ob Elektro Velcani deinen Auftrag übernehmen kann.“
-
-## 5. MCP und WebMCP: Der eigene Assistent übernimmt
-
-**Ausgangspunkt:** Die Customer Journey beginnt künftig nicht auf CHECK24. Wenn mein Durchlauferhitzer kaputt ist, frage ich zuerst ChatGPT. Dort nenne ich die Typenbezeichnung und beantworte Rückfragen. Die Anforderungsanalyse ist damit schon gemacht. Dieser Kontext ist sehr wertvoll, liegt aber nicht bei CHECK24. Außerdem fühle ich mich im eigenen ChatGPT wohler als bei einem von tausend Website-Bots.
-
-- **MCP:** CHECK24 ist bereits in ChatGPT vertreten. Profis könnte dort ergänzt werden, bis hin zur standardisierten Nachricht an den Betrieb.
-- **WebMCP, mein Favorit:** Mein Assistent arbeitet direkt auf der Seite, wertet Angebote aus, geht bis zur Kontaktaufnahme und meldet sich, wenn es etwas Neues gibt. Persönliche Assistenten wie Dots oder Muse gehen in diese Richtung. Beides lässt sich verbinden.
-
-**Offene Fragen:**
-- Wie wird CHECK24 für Agenten sichtbar?
-- Wie verhindert man, dass Agenten nur die Daten nutzen und den Betrieb dann außerhalb der Plattform kontaktieren?
-
-## 6. Bilder und Video: zeigen statt beschreiben
-
-- **Bilder:** Ich fotografiere meinen Sicherungskasten, wenn ich nicht weiß, was für einer es ist. Sophie oder mein eigener Assistent ordnet ihn ein. Heute bin ich auf Sprache angewiesen.
-- **Zukunftsmusik:** Ich zeige den Mangel im Videochat mit einer KI. Mit meiner Erlaubnis wertet sie passende Ausschnitte aus.
+**Was ich von CHECK24 Profis erwarte:** standardisierter Ablauf, schneller Vergleich, direkt sichtbarer Preis. Einen Handwerker zu rufen ist lästig, genau das soll die Plattform abnehmen.
 
 ---
 
-## Anhang: Recherche von Claude zu diesen Notizen
+## 1. Landingpage: Wo gehört mein Anliegen hin?
 
-*Nicht Teil von Jans Gedanken.*
+**Beobachtung**
+- „Elektrik im Garten“ passt für mich als Laien in keine der Leistungen.
+- Ich weiß nicht einmal, ob der Elektriker oder der Gartenbauer zuständig ist.
+
+**Idee**
+- Ein prominentes Suchfeld, in dem ich mein Vorhaben frei beschreibe.
+- Die KI ordnet im Hintergrund zu. Ein KI-Branding braucht es nicht.
+
+<img src="screenshots/leistungen_1.png" width="240"> <img src="screenshots/leistungen_2.png" width="240">
+
+*Am Rand, eher außerhalb des Cases: Auf der allgemeinen Profis-Seite gibt es für „Elektrik im Garten“ gar keinen Treffer.*
+
+<img src="screenshots/suche_elektrik_im_garten.png" width="480">
+
+## 2. Projektfragen: Klicke ich hier richtig?
+
+**Beobachtung**
+- Die Optionen sind sehr spezifisch. Ob es um Starkstrom geht, weiß ich nicht.
+- Ich habe das Gefühl, im falschen Raster zu landen und Angebote zu verpassen.
+- Gut: Man muss nicht alles auswählen.
+
+**Idee**
+- Ich beschreibe mein Vorhaben, die KI leitet die passenden Antworten ab.
+- Rückfragen kann ich direkt an dieser Stelle stellen.
+
+<img src="screenshots/projektfragen_kabel_leitungen.png" width="380">
+
+## 3. Angebote und Profil: Passt dieser Betrieb zu mir?
+
+**Beobachtung**
+- Sophie konnte nicht sagen, ob Elektro Velcani auch im Garten arbeitet, und verwies auf das Profil.
+- Ich muss alle Angebote selbst durchsehen und verstehe nicht immer, was sie bedeuten.
+
+**Idee**
+- Die KI greift auf die konkreten Angebote zu und zeigt, was für mich relevant ist.
+- Wie bei einem Paper: Ich will nicht alles lesen, sondern wissen, ob es für mich passt.
+
+<img src="screenshots/sophie_elektro_velcani.png" width="480">
+
+## 4. Sophie: Wann hilft sie mir?
+
+**Beobachtung**
+- Sie sitzt unten rechts und wirkt wie ein normaler Chat-Assistent.
+- Was sie kann, lässt sich schwer einschätzen. Ich würde deshalb nicht alles in Sophie packen.
+
+**Idee**
+- Ein Hinweis direkt am Angebot: „Frag, ob Elektro Velcani deinen Auftrag übernehmen kann.“
+
+## 5. MCP und WebMCP: Mein Assistent übernimmt
+
+**Beobachtung**
+- Ist mein Durchlauferhitzer kaputt, frage ich zuerst ChatGPT.
+- Nach Typenbezeichnung und Rückfragen ist die Anforderungsanalyse dort schon fertig.
+- Im eigenen ChatGPT fühle ich mich wohler als bei einem von tausend Website-Bots.
+
+**Idee**
+
+| MCP | WebMCP (mein Favorit) |
+|---|---|
+| CHECK24 ist schon in ChatGPT, Profis kommt dazu | Mein Assistent arbeitet direkt auf der Seite |
+| Standardisierte Nachricht an den Betrieb | Wertet Angebote aus, geht bis zur Kontaktaufnahme und meldet sich wieder |
+
+Persönliche Assistenten wie **ChatGPT Dots, Meta Muse und n8n Nod** gehen in diese Richtung. MCP und WebMCP lassen sich verbinden.
+
+**Offene Fragen**
+- Wie wird CHECK24 für Agenten sichtbar?
+- Wie verhindert man, dass Agenten nur die Daten nutzen und den Betrieb außerhalb der Plattform kontaktieren?
+
+## 6. Bilder und Video: Zeigen statt beschreiben
+
+- **Foto:** Ich fotografiere meinen Sicherungskasten, die KI ordnet ihn ein. Das geht über Sophie oder meinen eigenen Assistenten.
+- **Zukunftsmusik:** Ich zeige den Mangel im Videochat. Mit meiner Erlaubnis wertet die KI passende Ausschnitte aus.
+
+---
+
+<details>
+<summary><b>Anhang: Recherche von Claude</b> (nicht Teil meiner Gedanken, zum Aufklappen)</summary>
 
 | Punkt | Ergebnis | Belastbarkeit |
 |---|---|---|
@@ -71,3 +106,6 @@ Warum nutze ich CHECK24 Profis? Ich möchte einen standardisierten Ablauf, Angeb
 | **CHECK24 in ChatGPT** | App vorhanden, gelistet für Reisen, Reifen und mehr. [Quelle](https://www.getdrio.com/app-tracker/check24) | Handwerker werden dort nicht genannt. Eine Claude-Anbindung habe ich nicht gefunden. |
 | **WebMCP** | Noch ein Chrome-Test, verlängert bis Chrome 162. Von Firefox und Safari gibt es kein Signal. [Quelle](https://groups.google.com/a/chromium.org/g/blink-dev/c/lkdLdy5VPoA/m/i7z0TIoUCQAJ) | Eher Ausblick als erster Schritt. |
 | **Elektrik im Garten** | Die FAQ der Elektriker-Seite behandelt „Elektroarbeiten im Außenbereich“, in der Leistungsauswahl fehlt ein solcher Eintrag. | Selbst auf der Seite gesehen. |
+| **n8n Nod** | Quelloffener persönlicher Assistent von n8n Labs, seit 10.11.2026 als Forschungsvorschau verfügbar. [Quelle](https://www.dsebastien.net/nod-ai/) | Experiment, kein fertiges Produkt. |
+
+</details>
