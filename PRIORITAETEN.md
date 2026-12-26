@@ -32,6 +32,10 @@ Kein vierter Punkt, sondern die Verbindung von 2 und 1.
 
 > **Passt am besten:** Erdarbeiten sind enthalten. **Alternative:** günstiger, aber ohne Erdarbeiten.
 
+6. **Kontaktieren:** Der Betrieb erhält Auftrag, Angaben und die offenen Fragen. Danach sieht der Kunde immer, wer dran ist, und beantwortet Rückfragen mit Vorschlägen oder frei.
+
+**AI Support mit Seitenkontext:** Kein eigener Schritt, sondern auf jeder Seite dabei. Er kennt Projekt, sichtbare Angebote, Profil und Kontakt.
+
 **Regel:** Feste Kriterien wie Umfang, Verfügbarkeit und Preis bestimmen die Auswahl. Die KI erklärt sie nur.
 
 ## 1. Angebote verstehen und vergleichen
@@ -77,6 +81,10 @@ Kein vierter Punkt, sondern die Verbindung von 2 und 1.
 
 **Mögliche Technik:** MCP und WebMCP. CHECK24 hat bereits eine App in ChatGPT, WebMCP wird in Chrome noch getestet.
 
+## Beleg zur Kontaktaufnahme
+
+Eigener Test am 26.12.2026, eingeloggt, ein Kontakt: Die Angebotsdetails im Chat zeigen Preis, Zeitraum und die gewählte Leistung. Eine freie Beschreibung oder Fragen an den Betrieb stehen dort nicht. Der Chat sagt nicht, wann der Betrieb antwortet und wer dran ist. Was der Betrieb selbst sieht, ist aus Kundensicht nicht erkennbar.
+
 ## Wahrscheinliche Rückfragen
 
 | Frage | Antwort |
@@ -97,6 +105,7 @@ Kein vierter Punkt, sondern die Verbindung von 2 und 1.
 |---|---|---|
 | **Muss** | Beschreiben, Projektkarte, hervorgehobenes Angebot mit Begründung | Zeigt die Hauptidee vollständig |
 | **Soll** | Fragen im Profil, zunächst mit drei vorgegebenen Fragen | Vertieft den Vergleich, trägt die Demo aber nicht |
+| **Soll** | Kontakt mit Status und Antwortvorschlägen, Betrieb simuliert | Der Kontext endet nicht beim Klick auf „Kontaktieren“ |
 | **Kann** | Foto beim Beschreiben | Umgesetzt. Kurz zeigen, Beispielfoto als Absicherung |
 | **Nicht bauen** | MCP, WebMCP, freier Chat zu beliebigen Themen, Login | Folie genügt oder lenkt ab |
 
