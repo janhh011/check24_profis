@@ -9,7 +9,7 @@
 | **1** | **Angebote verstehen und vergleichen**, in Liste und Profil | Hauptidee | Weiß, welches Angebot passt und warum |
 | **2** | **Anliegen in Alltagssprache beschreiben**, auch in der normalen Suche | Voraussetzung | Findet das Richtige ohne Fachbegriffe |
 | **3** | **Foto als Eingabe** | Zweiter Eingabeweg zu 2 | Zeigt, was er nicht benennen kann |
-| **4** | **MCP und WebMCP** | Ausblick | Der eigene Assistent vergleicht und fragt an |
+| **4** | **Optimierung für Agenten** | Ausblick | Der eigene Assistent vergleicht und fragt an |
 
 **Gestaltungsprinzip für alles:** Heute antwortet Sophie. Künftig arbeitet die Seite mit.
 
@@ -66,13 +66,19 @@ Kein fünfter Punkt, sondern die Verbindung von 2 und 1.
 
 **Noch prüfen:** Gibt es eingeloggt schon einen Foto-Upload?
 
-## 4. Ausblick: MCP und WebMCP
+## 4. Ausblick: Optimierung für Agenten
+
+> **Heute optimieren wir die Seite für Menschen, künftig auch für ihre Assistenten.**
 
 **Warum:** Viele beginnen künftig bei ihrem eigenen Assistenten. Dort liegt der Kontext schon vor. CHECK24 hat Preise, geprüfte Profile und verifizierte Bewertungen an einem Ort und wäre damit eine gute Quelle für Vergleiche.
 
-**Wie:** Der Vergleich darf nach außen, die Kontaktaufnahme läuft weiter über CHECK24 und nur mit Bestätigung des Kunden.
+**Drei Stufen:**
 
-**Stand:** CHECK24 hat bereits eine App in ChatGPT. WebMCP wird in Chrome noch getestet.
+1. **Gefunden werden:** Leistungen, Preise und Bewertungen so strukturieren, dass Agenten sie richtig lesen.
+2. **Verstanden werden:** Agenten übergeben den Projektbrief und erhalten passende Angebote mit Umfang und offenen Punkten.
+3. **Handeln lassen:** Agenten bereiten die Anfrage vor, der Kunde bestätigt sie. Der Kontakt läuft weiter über CHECK24.
+
+**Mögliche Technik:** MCP und WebMCP. CHECK24 hat bereits eine App in ChatGPT, WebMCP wird in Chrome noch getestet.
 
 ## Wahrscheinliche Rückfragen
 
