@@ -7,9 +7,8 @@
 | | Was | Rolle | Vorteil für den Kunden |
 |---|---|---|---|
 | **1** | **Angebote verstehen und vergleichen**, in Liste und Profil | Hauptidee | Weiß, welches Angebot passt und warum |
-| **2** | **Anliegen in Alltagssprache beschreiben**, auch in der normalen Suche | Voraussetzung | Findet das Richtige ohne Fachbegriffe |
-| **3** | **Foto als Eingabe** | Zweiter Eingabeweg zu 2 | Zeigt, was er nicht benennen kann |
-| **4** | **Optimierung für Agenten** | Ausblick | Der eigene Assistent vergleicht und fragt an |
+| **2** | **Anliegen beschreiben**, in Alltagssprache, per Sprache oder Foto, auch in der normalen Suche | Voraussetzung | Findet das Richtige ohne Fachbegriffe und zeigt, was er nicht benennen kann |
+| **3** | **Optimierung für Agenten** | Ausblick | Der eigene Assistent vergleicht und fragt an |
 
 **Gestaltungsprinzip für alles:** Heute antwortet Sophie. Künftig arbeitet die Seite mit.
 
@@ -23,9 +22,9 @@ Dafür ist ein Elektriker zuständig. Als Laie findet man es aber schwer: Steckd
 
 ## Der Hauptablauf: Das Gespräch steuert die Seite
 
-Kein fünfter Punkt, sondern die Verbindung von 2 und 1.
+Kein vierter Punkt, sondern die Verbindung von 2 und 1.
 
-1. **Beschreiben:** Der Kunde schildert sein Anliegen, im Suchfeld oder bei Sophie.
+1. **Beschreiben:** Der Kunde schildert oder fotografiert sein Anliegen, im Suchfeld oder bei Sophie.
 2. **Mitlesen:** Eine Projektkarte füllt sich sichtbar mit Leistung, Ort und offenen Punkten.
 3. **Rückfragen:** Höchstens drei, dann reicht es.
 4. **Bestätigen:** Der Kunde prüft die Karte und klickt auf „Passende Elektriker ansehen“. Er wird nicht automatisch weitergeleitet.
@@ -50,7 +49,7 @@ Kein fünfter Punkt, sondern die Verbindung von 2 und 1.
 
 **Vorteil:** Kunden vergleichen gleichen Umfang statt nur Preise. Elektriker erhalten besser passende Anfragen. CHECK24 erfährt, was Kunden brauchen und woran sie zögern, und kann Anfragen mit Einwilligung gezielter vermitteln.
 
-## 2. Anliegen in Alltagssprache beschreiben
+## 2. Anliegen beschreiben: Text, Sprache oder Foto
 
 **Heute:** Freie Beschreibung funktioniert nur im Chat mit Sophie. Suche und Projektfragen bestehen aus festen Kategorien.
 
@@ -58,15 +57,13 @@ Kein fünfter Punkt, sondern die Verbindung von 2 und 1.
 
 **Vorteil:** Weniger Abbrüche am Einstieg, klarere Anfragen, bessere Grundlage für den Vergleich.
 
-## 3. Foto als Eingabe
+**Foto als optionaler Anhang:** Ein Eingabefeld wie in bekannten KI-Chats, mit Büroklammer, Mikrofon und Senden. Der Kunde fotografiert zum Beispiel das Typenschild seines Durchlauferhitzers. Die KI schlägt Gerät, Hersteller und Typ vor, der Kunde bestätigt sie. Eine Ferndiagnose gibt sie nicht.
 
-**Künftig:** Der Kunde fotografiert zum Beispiel seinen Sicherungskasten. Die KI schlägt Angaben vor, der Kunde bestätigt sie. Eine Ferndiagnose gibt sie nicht.
+**Zum Foto vorsichtig formulieren:** Im Test war kein Upload sichtbar. Laut Sophie ist er möglich, wenn die Funktion angezeigt wird.
 
-**Vorteil:** Weniger Rückfragen, auch ohne Fachwissen.
+**Benchmark:** ImmoScout24 hat eine KI-Suche direkt im Suchfeld der Startseite, mit Beispielsätzen zum Antippen. [Screenshot vom 26.12.2026](Vorbereitung/screenshots/benchmark_immoscout24_ki_suche.png)
 
-**Noch prüfen:** Gibt es eingeloggt schon einen Foto-Upload?
-
-## 4. Ausblick: Optimierung für Agenten
+## 3. Ausblick: Optimierung für Agenten
 
 > **Heute optimieren wir die Seite für Menschen, künftig auch für ihre Assistenten.**
 
@@ -100,7 +97,7 @@ Kein fünfter Punkt, sondern die Verbindung von 2 und 1.
 |---|---|---|
 | **Muss** | Beschreiben, Projektkarte, hervorgehobenes Angebot mit Begründung | Zeigt die Hauptidee vollständig |
 | **Soll** | Fragen im Profil, zunächst mit drei vorgegebenen Fragen | Vertieft den Vergleich, trägt die Demo aber nicht |
-| **Kann** | Foto | Eindrucksvoll, aber zusätzliche Fehlerquelle |
+| **Kann** | Foto beim Beschreiben | Umgesetzt. Kurz zeigen, Beispielfoto als Absicherung |
 | **Nicht bauen** | MCP, WebMCP, freier Chat zu beliebigen Themen, Login | Folie genügt oder lenkt ab |
 
 **Vereinfachung:** Statt eines offenen Chats ein Eingabefeld und bis zu drei Rückfragen mit Antwortknöpfen. Das wirkt genauso, ist live aber viel verlässlicher.
