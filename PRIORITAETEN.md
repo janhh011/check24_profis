@@ -32,7 +32,7 @@ Kein vierter Punkt, sondern die Verbindung von 2 und 1.
 
 > **Passt am besten:** Erdarbeiten sind enthalten. **Alternative:** günstiger, aber ohne Erdarbeiten.
 
-6. **Kontaktieren:** Der Betrieb erhält Auftrag, Angaben und die offenen Fragen. Danach sieht der Kunde immer, wer dran ist, und beantwortet Rückfragen mit Vorschlägen oder frei.
+6. **Kontaktieren:** Ein Klick, ohne Nachricht. Der Betrieb sieht die Projektangaben und meldet sich. Danach sieht der Kunde immer, wer dran ist, und beantwortet Rückfragen mit Vorschlägen oder frei.
 
 **AI Support mit Seitenkontext:** Kein eigener Schritt, sondern auf jeder Seite dabei. Er kennt Projekt, sichtbare Angebote, Profil und Kontakt.
 
@@ -78,6 +78,8 @@ Kein vierter Punkt, sondern die Verbindung von 2 und 1.
 1. **Gefunden werden:** Leistungen, Preise und Bewertungen so strukturieren, dass Agenten sie richtig lesen.
 2. **Verstanden werden:** Agenten übergeben den Projektbrief und erhalten passende Angebote mit Umfang und offenen Punkten.
 3. **Handeln lassen:** Agenten bereiten die Anfrage vor, der Kunde bestätigt sie. Der Kontakt läuft weiter über CHECK24.
+
+**Beispiel Termin:** Der Betrieb fragt, ob Montag um 10 Uhr passt. Auf der Seite muss der Kunde antworten. Sein eigener Assistent kennt den Kalender und schlägt die Antwort gleich vor. Was schon irgendwo bekannt ist, muss niemand noch einmal abfragen. Der Kunde bestätigt.
 
 **Mögliche Technik:** MCP und WebMCP. CHECK24 hat bereits eine App in ChatGPT, WebMCP wird in Chrome noch getestet.
 
