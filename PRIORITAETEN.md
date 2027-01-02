@@ -34,7 +34,7 @@ Kein vierter Punkt, sondern die Verbindung von 2 und 1.
 
 6. **Kontaktieren:** Ein Klick, ohne Nachricht. Der Betrieb sieht die Projektangaben und meldet sich. Danach sieht der Kunde immer, wer dran ist, und beantwortet Rückfragen mit Vorschlägen oder frei.
 
-**AI Support mit Seitenkontext:** Kein eigener Schritt, sondern auf jeder Seite dabei. Er kennt Projekt, sichtbare Angebote, Profil und Kontakt.
+**AI Support mit Seitenkontext:** Ausbau eines bestehenden Features, deshalb ohne Nummer. Den Chat gibt es auf CHECK24 schon. Neu ist, dass sich Antworten auf Projekt, sichtbare Angebote, Profil und Kontakt beziehen.
 
 **Regel:** Feste Kriterien wie Umfang, Verfügbarkeit und Preis bestimmen die Auswahl. Die KI erklärt sie nur.
 
@@ -87,6 +87,10 @@ Kein vierter Punkt, sondern die Verbindung von 2 und 1.
 - **Videoanalyse:** Der Kunde filmt die Stelle kurz, der Assistent macht daraus eine Projektbeschreibung. *Noch prüfen, ob Dots das heute kann.*
 
 Quellen: [Al Jazeera zum Start](https://www.aljazeera.com/economy/2026/9/30/openai-launches-dots-personal-ai-assistant-built-to-handle-everything), [Fast Company, Test mit Kalender](https://fastcompany.com/91620082/openai-dots-agent-review)
+
+**Merkposten: Vorteil eines Plugins in ChatGPT.** Handwerker braucht man selten, Reisen vergleicht man öfter. Wer das CHECK24-Plugin dafür schon nutzt, hat es auch bei der Elektrikersuche verbunden:
+- **Cross-Selling:** Häufig genutzte Produkte wie der Reisevergleich bringen Kunden zu Profis.
+- **Standardquelle:** ChatGPT greift dann bevorzugt auf das Plugin zurück, statt frei im Web zu suchen. *Annahme, noch prüfen: Wann wählt ChatGPT ein verbundenes Plugin von selbst?*
 
 **Mögliche Technik:** MCP und WebMCP. CHECK24 hat bereits eine App in ChatGPT, WebMCP wird in Chrome noch getestet.
 
