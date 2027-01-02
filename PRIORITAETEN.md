@@ -81,6 +81,13 @@ Kein vierter Punkt, sondern die Verbindung von 2 und 1.
 
 **Beispiel Termin:** Der Betrieb fragt, ob Montag um 10 Uhr passt. Auf der Seite muss der Kunde antworten. Sein eigener Assistent kennt den Kalender und schlägt die Antwort gleich vor. Was schon irgendwo bekannt ist, muss niemand noch einmal abfragen. Der Kunde bestätigt.
 
+**Merkposten: persönliche Assistenten wie Dots.** Dots ist der dauerhaft aktive Assistent von OpenAI, vorgestellt im September 2026. Über MCP, Plugin oder WebMCP könnte so ein Assistent bei CHECK24 anfragen und mitbringen, was die Seite nicht weiß:
+- **Zugriff auf den Kalender:** Termine abgleichen, ohne dass der Kunde nachsehen muss.
+- **Kontextmaximierung:** Was der Assistent schon weiß, zum Beispiel Wohnort oder frühere Aufträge, muss der Kunde nicht noch einmal angeben.
+- **Videoanalyse:** Der Kunde filmt die Stelle kurz, der Assistent macht daraus eine Projektbeschreibung. *Noch prüfen, ob Dots das heute kann.*
+
+Quellen: [Al Jazeera zum Start](https://www.aljazeera.com/economy/2026/9/30/openai-launches-dots-personal-ai-assistant-built-to-handle-everything), [Fast Company, Test mit Kalender](https://fastcompany.com/91620082/openai-dots-agent-review)
+
 **Mögliche Technik:** MCP und WebMCP. CHECK24 hat bereits eine App in ChatGPT, WebMCP wird in Chrome noch getestet.
 
 ## Beleg zur Kontaktaufnahme
